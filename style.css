@@ -127,3 +127,7 @@ button[disabled]{opacity:0.6; cursor:default}
   border-radius:8px;
   display:block;
 }
+
+.profile img{
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+}
