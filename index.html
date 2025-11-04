@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <main class="container" id="main-content">
+    <header class="header card" role="banner" aria-label="Main header">
+      <div class="brand band">
+        <div class="logo" aria-hidden="true">HL</div>
+        <div>
+          <div style="font-weight:700">Holumide Lummy</div>
+          <div class="meta">web & faith journey</div>
+        </div>git log
+        
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <a href="about.html" data-testid="nav-about">About</a>
+        <a href="contact.html" aria-current="page" data-testid="nav-contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="card" aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Contact Me</h1>
+      <p class="meta">Have a project, feedback or prayer request? Send a short message — I check messages regularly.</p>
+
+      <!-- Accessible contact form -->
+      <form id="contactForm" novalidate aria-describedby="form-desc" class="mt-8" data-testid="contact-form">
+        <p id="form-desc" class="input-hint">All fields marked with <span aria-hidden="true">*</span> are required.</p>
+
+        <div class="form-grid" role="group" aria-labelledby="contact-heading">
+          <!-- Name -->
+          <div class="form-row">
+            <label for="name">Full name <span aria-hidden="true">*</span></label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              minlength="2"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="name-error"
+              data-testid="input-name"
+            />
+            <div id="name-error" class="error" role="alert" aria-live="polite" data-testid="error-name"></div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-row">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="email-error"
+              placeholder="you@example.com"
+              data-testid="input-email"
+            />
+            <div id="email-error" class="error" role="alert" aria-live="polite" data-testid="error-email"></div>
+          </div>
+
+          <!-- Subject -->
+          <div class="form-row" style="grid-column: 1 / -1;">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" maxlength="100" data-testid="input-subject" />
+            <div class="input-hint">Keep it short — 100 characters max.</div>
+          </div>
+
+          <!-- Message -->
+          <div class="form-row" style="grid-column: 1 / -1;">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              minlength="6"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="message-error"
+              data-testid="input-message"
+            ></textarea>
+            <div id="message-error" class="error" role="alert" aria-live="polite" data-testid="error-message"></div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:12px; align-items:center;">
+          <button type="submit" id="submitBtn" data-testid="submit-btn">Send message</button>
+          <div id="form-status" class="meta" role="status" aria-live="polite" data-testid="form-status"></div>
+        </div>
+      </form>
+    </section>
+
+    <footer style="margin-top:18px; text-align:center;">
+      <p class="meta">Made with faith and code • <a href="about.html">About me</a></p>
+    </footer>
+  </main>
+</body>
+</html>
